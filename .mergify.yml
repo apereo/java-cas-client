@@ -1,8 +1,8 @@
 pull_request_rules:
   - name: automatic merge
     conditions:
-      - status-success=build (ubuntu-latest)
-      - status-success=WIP
+      - check-success=build (ubuntu-latest)
+      - check-success=WIP
       - "#changes-requested-reviews-by=0"
       - base=master
       - label=dependencies
